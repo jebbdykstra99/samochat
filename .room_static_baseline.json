@@ -1,0 +1,54 @@
+{
+  "sourceCommit": "4ca4946bc29fe5143588d283b9d35656c45c1c00",
+  "note": "Pre-existing room_static_check findings. CI prints them as warnings and fails on any new finding, a stale shell pin, or the legal-bar lint.",
+  "counts": {
+    "site.json": 1,
+    "sitemap": 10
+  },
+  "findings": [
+    {
+      "code": "site.json",
+      "msg": "$: missing required property pixel"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: ask-samo.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: big-blue-bus.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: citytv.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: eats.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: events.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: housing.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: lox.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: pier-promenade.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: recommendations.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: venice-edge.html"
+    }
+  ]
+}
