@@ -1,0 +1,59 @@
+{
+  "sourceCommit": "460fee16872b43f2b0cc09047afaf781205951fd",
+  "note": "Pre-existing findings. CI warns on these and fails on any new finding. noindex, pii, path, lock, budget, minAge, legal and stale cannot be listed here.",
+  "counts": {
+    "site.json": 1,
+    "sitemap": 10,
+    "stylesheet": 1
+  },
+  "findings": [
+    {
+      "code": "site.json",
+      "msg": "$: missing required property pixel"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: ask-samo.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: big-blue-bus.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: citytv.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: eats.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: events.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: housing.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: lox.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: pier-promenade.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: recommendations.html"
+    },
+    {
+      "code": "sitemap",
+      "msg": "indexable page missing from sitemap.xml: venice-edge.html"
+    },
+    {
+      "code": "stylesheet",
+      "msg": "index.html: external stylesheet https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap"
+    }
+  ]
+}
