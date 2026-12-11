@@ -429,5 +429,72 @@
   },
   "minAge": 18,
   "redditCrosspost": false,
-  "accountsOpen": true
+  "accountsOpen": true,
+  "heroImages": {
+    "interval": 7000,
+    "backsplash": "#12303a",
+    "scrim": "linear-gradient(180deg, rgba(18,48,58,.06) 0%, rgba(18,48,58,.04) 45%, rgba(18,48,58,.16) 75%, rgba(12,33,40,.34) 100%)",
+    "items": [
+      {
+        "id": "sm01",
+        "src": "/assets/hero/sm01-state-beach-1200.webp",
+        "srcSm": "/assets/hero/sm01-state-beach-600.webp",
+        "fallback": "/assets/hero/sm01-state-beach-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 45%",
+        "alt": "Santa Monica State Beach and the bay seen from the bluff at Palisades Park, with palms and yellow wildflowers in the foreground.",
+        "credit": "Z3lvs",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santa_Monica_State_Beach_from_Palisades_Park%2C_California.jpg",
+        "modified": "cropped"
+      },
+      {
+        "id": "sm02",
+        "src": "/assets/hero/sm02-pier-sunset-1200.webp",
+        "srcSm": "/assets/hero/sm02-pier-sunset-600.webp",
+        "fallback": "/assets/hero/sm02-pier-sunset-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 45%",
+        "alt": "The sun setting in gold over the Pacific with the Santa Monica Pier on the horizon.",
+        "credit": "Tom Ek",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santa_Monica_pier_%2832613513350%29.jpg",
+        "modified": "cropped"
+      },
+      {
+        "id": "sm03",
+        "src": "/assets/hero/sm03-third-street-promenade-1200.webp",
+        "srcSm": "/assets/hero/sm03-third-street-promenade-600.webp",
+        "fallback": "/assets/hero/sm03-third-street-promenade-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 40%",
+        "alt": "Palm trees lining the pedestrian Third Street Promenade in Santa Monica under a blue sky.",
+        "credit": "Cayambe",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santa_Monica_%E2%80%93_Third_Street_Promenade_%28a%29_06_Sept_2017.jpg",
+        "modified": "cropped"
+      },
+      {
+        "id": "sm04",
+        "src": "/assets/hero/sm04-pier-blue-hour-1200.webp",
+        "srcSm": "/assets/hero/sm04-pier-blue-hour-600.webp",
+        "fallback": "/assets/hero/sm04-pier-blue-hour-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 45%",
+        "alt": "The Santa Monica Pier Ferris wheel lit against the evening sky just after sunset.",
+        "credit": "Erwin Kreijne",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santa_Monica_Pier_after_Sunset_-_panoramio.jpg",
+        "modified": "cropped"
+      }
+    ]
+  }
 }
