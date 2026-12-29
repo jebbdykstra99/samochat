@@ -13,7 +13,7 @@
     "rooms-directory.json": "f02552fa616b49919986d430d4677416d6f11679118d0a005d02c3371f6552c3",
     "styles.css": "0315822d68b924568b4b466470e2d5f65bceebb5828f077e3060d7bd3cfb1f9e",
     "factory-shell.css": "362ffc799a05c5aab65591079d0fb6c8e9292b1edffcbc4c7cc0c12e64cbfa43",
-    "factory-signin.js": "94ecee2233d1984efbac38ff896cf0187323891e253251df57604e4f9a42de95"
+    "factory-signin.js": "219642b2b363d1c280daa0474bd174831bf3f21050829ae152bb1057620040a3"
   },
   "keepFiles": [
     "takedown.js"
